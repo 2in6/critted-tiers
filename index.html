@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Critted Tiers</title>
+<meta name="description" content="Critted Tiers - competitive Minecraft PvP tier rankings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ---------- nav ---------- -->
+  <header class="nav">
+    <a class="logo" href="./" aria-label="Critted Tiers">
+      <img class="logo__img" src="minecraft_title.png" alt="Critted Tiers" draggable="false">
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary"></nav>
+
+    <!-- typing filters nothing; Enter opens that player's profile -->
+    <label class="search" for="search">
+      <span class="search__icon" id="searchIcon"></span>
+      <input id="search" type="search" placeholder="Search player…" autocomplete="off" spellcheck="false">
+    </label>
+  </header>
+
+  <!-- ---------- kit tabs ---------- -->
+  <!-- the indicator is a sibling of the list so re-rendering the tabs can't wipe it -->
+  <div class="tabs">
+    <div class="tabs__list" id="kitTabs" role="tablist" aria-label="Gamemode"></div>
+    <span class="tabs__ind" id="tabInd" aria-hidden="true"></span>
+  </div>
+
+  <!-- ---------- main panel ---------- -->
+  <div class="panel">
+    <ol class="rows" id="rows"></ol>
+    <p class="empty" id="empty" hidden>No players match that search.</p>
+  </div>
+
+  <footer class="foot">
+    <span>Critted Tiers. Sample data. Not affiliated with Mojang or Microsoft.</span>
+    <span id="footUpdated"></span>
+  </footer>
+</div>
+
+<!-- ---------- profile modal ---------- -->
+<div class="modal" id="playerModal" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="pfName">
+    <button class="modal__x" type="button" data-close aria-label="Close"><span id="closeIcon"></span></button>
+    <div id="playerBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

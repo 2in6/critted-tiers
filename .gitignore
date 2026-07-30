@@ -1,0 +1,13 @@
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# stray local file, not part of the site
+test.txt
+
+# only relevant if tooling is ever added
+node_modules/
+*.log

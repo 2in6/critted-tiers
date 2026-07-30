@@ -1,0 +1,67 @@
+{
+  "site": {
+    "name": "Critted Tiers",
+    "discord": "https://discord.gg/critted",
+    "lastUpdated": "2026-07-30"
+  },
+
+  "nav": [
+    { "label": "Rankings", "icon": "trophy",  "href": "#", "top": true },
+    { "label": "Discord",  "icon": "discord", "href": "https://discord.com", "external": true }
+  ],
+
+  "_maxRows": "How many players the board lists at once.",
+  "maxRows": 50,
+
+  "_render": "vzge.me 3D skin renders. {name} and {size} are substituted. Params: no_shadow off; cape, helmet and overlay are on by default; flip, back and autocrop are off by default.",
+  "render": {
+    "row":         "https://vzge.me/bust/{size}/{name}.png?no_shadow",
+    "rowSize":     176,
+    "profile":     "https://vzge.me/bust/{size}/{name}.png?no_shadow",
+    "profileSize": 256,
+    "_fallbackId": "vzge 404s on names it can't resolve; this default-skin UUID is rendered instead",
+    "fallbackId":  "8667ba71-b85a-4004-af54-457a9734eed7"
+  },
+
+  "kits": [
+    { "id": "sword",      "name": "Sword",          "short": "SWORD", "icon": "sword",     "flipX": true, "color": "#5aa9f8" },
+    { "id": "axe",        "name": "Axe",            "short": "AXE",   "icon": "axe",       "color": "#7dd3fc" },
+    { "id": "uhc",        "name": "UHC",            "short": "UHC",   "icon": "shield",    "color": "#f4606a" },
+    { "id": "shieldless", "name": "Shieldless UHC", "short": "SHLD",  "icon": "shieldBan", "color": "#c084fc" },
+    { "id": "smp",        "name": "SMP",            "short": "SMP",   "icon": "zap",       "color": "#34d399" }
+  ],
+
+  "_tiers": "Points order the board only. They are never shown in the UI.",
+  "tiers": {
+    "order": ["HT1", "LT1", "HT2", "LT2", "HT3", "LT3", "HT4", "LT4", "HT5", "LT5"],
+    "points": {
+      "HT1": 10, "LT1": 9,
+      "HT2": 8,  "LT2": 7,
+      "HT3": 6,  "LT3": 5,
+      "HT4": 4,  "LT4": 3,
+      "HT5": 2,  "LT5": 1
+    },
+    "_colors": "Tier hue mirrors the title ladder: T1 gold, T2 yellow, T3 purple, T4 brown, T5 grey. HT is the brighter half of each pair.",
+    "colors": {
+      "HT1": "#f3c34e", "LT1": "#d99a2b",
+      "HT2": "#ecd257", "LT2": "#bda63c",
+      "HT3": "#ab86da", "LT3": "#8264a8",
+      "HT4": "#c1905f", "LT4": "#946338",
+      "HT5": "#98a2ae", "LT5": "#6b7480"
+    }
+  },
+
+  "_titles": "Thresholds scaled to the five-kit range (max 5 x 10 = 50). 0 points earns no title.",
+  "titles": [
+    { "min": 40, "name": "Legend", "color": "#e5a93c" },
+    { "min": 30, "name": "Master", "color": "#ecd257" },
+    { "min": 20, "name": "Ace",    "color": "#9575b8" },
+    { "min": 10, "name": "Novice", "color": "#a5703f" },
+    { "min": 1,  "name": "Casual", "color": "#9a9a9a" }
+  ],
+
+  "regions": [
+    { "id": "NA", "name": "North America", "color": "#f4606a" },
+    { "id": "EU", "name": "Europe",        "color": "#4ade80" }
+  ]
+}
